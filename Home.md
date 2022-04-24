@@ -1,6 +1,17 @@
-# Projeto Batata
+# Projeto "XX"
 
+**Nome:**
 
-## Descrição
+**Missão/Objetivo:**
 
-Este projeto tem por objetivo ...
+**Integrantes:**
+
+**Orientador(a):** Prof. 
+
+## Descrição Geral e Escopo da Solução Tecnológica
+
+* [[Requisitos Funcionais e Não-Funcionais]]
+* [[Usuários e Sistemas Externos]]
+* [[Interfaces de Usuário]]
+* [[Benefícios da Solução Tecnológica para o Usuário Final]]
+* [[Limites da Solução Tecnológica]]
