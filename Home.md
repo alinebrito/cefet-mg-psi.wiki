@@ -13,5 +13,4 @@
 * [[Requisitos Funcionais e Não-Funcionais]]
 * [[Usuários e Sistemas Externos]]
 * [[Interfaces de Usuário]]
-* [[Benefícios da Solução Tecnológica para o Usuário Final]]
-* [[Limites da Solução Tecnológica]]
+* [[Benefícios e Limites da Solução Tecnológica]]
