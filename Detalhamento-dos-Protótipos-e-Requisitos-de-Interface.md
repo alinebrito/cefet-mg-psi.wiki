@@ -1,0 +1,1 @@
+# Detalhamento dos Protótipos e Requisitos de Interface
