@@ -2,12 +2,44 @@
 
 ## Diagrama de Casos de Uso (Diagrama de Contexto)
 
+> Adicionar imagens dos diagramas neste espaço.
+
 ## Descrição em Alto Nível dos Casos de Uso
 
-## Detalhamento Essencial do Caso de uso <NOME DO CASO DE USO>
+| #  | Código e Nome  | Descrição  |
+|:-:|:-|:-|
+|  1 | CSU01 - Nome  |   |
+|  2 | CSU02 - Nome  |   |
+|  3 | ...  |   | 
 
-## Detalhamento Essencial do Caso de uso <NOME DO CASO DE USO>
+## Detalhamento Essencial do Caso de uso `<NOME DO CASO DE USO>`
 
+> Precondições: 
 
+> Fluxo normal:\
+> ...\
+> ...\
+> ...\
+> ...
+
+> Extensões:\
+> ...\
+> ...\
+> ...
+
+## Detalhamento Essencial do Caso de uso `<NOME DO CASO DE USO>`
+
+> Precondições: 
+
+> Fluxo normal:\
+> ...\
+> ...\
+> ...\
+> ...
+
+> Extensões:\
+> ...\
+> ...\
+> ...
 
 
