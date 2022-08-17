@@ -24,4 +24,5 @@
 ## Projeto Detalhado
 
 * [[Classes de Projeto do Sistema]]
+* [[Diagramas de Sequência do Sistema]]
 
