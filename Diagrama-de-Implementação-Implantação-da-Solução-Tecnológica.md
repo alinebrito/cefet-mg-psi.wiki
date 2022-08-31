@@ -1,0 +1,2 @@
+
+> [Adicionar imagem do diagrama]
